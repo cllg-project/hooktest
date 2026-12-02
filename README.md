@@ -17,9 +17,15 @@ including tests for catalog registry.
 ## How to install
 
 ```sh
+pip install --pre hooktest
+```
+
+Or from source:
+
+```sh
 git clone https://github.com/cllg-project/hooktest.git
 cd hooktest
-python3 setup.py install
+pip install .
 ```
 
 ## How to run
