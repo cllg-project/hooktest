@@ -14,8 +14,8 @@
         </fileDesc>
         <encodingDesc>
             <refsDecl n="default">
-                <citeStructure match="/TEI/text/body//cb" use="@n" unit="column">
-                    <citeStructure match=".//milestone[@unit='letter']" use="@n" unit="letter" delim="."/>
+                <citeStructure match="/TEI/text/body//dap:self-closing(cb)" use="@n" unit="column">
+                    <citeStructure match=".//dap:self-closing(milestone[@unit='letter'])" use="@n" unit="letter" delim="."/>
                 </citeStructure>
             </refsDecl>
         </encodingDesc>

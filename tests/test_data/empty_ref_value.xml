@@ -15,7 +15,7 @@
         <encodingDesc>
             <refsDecl>
                 <citeStructure use="@n" match="/TEI/text/body/div" unit="chapter">
-                    <citeStructure use="@n" match=".//milestone[@unit='section']" unit="section" delim="."/>
+                    <citeStructure use="@n" match=".//dap:self-closing(milestone[@unit='section'])" unit="section" delim="."/>
                 </citeStructure>
             </refsDecl>
         </encodingDesc>

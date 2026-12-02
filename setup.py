@@ -32,6 +32,7 @@ setup(
     author='Thibault Clérice',
     author_email='leponteineptique@gmail.com',
     license='Mozilla Public License Version 2.0',
+    python_requires=">=3.12",
     packages=find_packages(exclude=("tests")),
     classifiers=[
         "Topic :: Software Development :: Quality Assurance",
@@ -39,7 +40,11 @@ setup(
         "Topic :: Software Development :: Version Control",
         "Topic :: Text Processing :: Markup :: XML",
         "Topic :: Text Processing :: General",
-        "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+        "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)",
+        "Programming Language :: Python :: 3",
+        "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
+        "Programming Language :: Python :: 3.14"
     ],
     install_requires=install_requires,
     tests_require=tests_require,

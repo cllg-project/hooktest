@@ -15,16 +15,16 @@
         <encodingDesc>
             <refsDecl n="default">
                 <citeStructure match="/TEI/text/body/div" use="@n" unit="chapter">
-                    <citeStructure match=".//milestone[@unit='section']" use="@n" unit="section" delim=".">
-                        <citeStructure match=".//milestone[@unit='item']" use="@n" unit="item" delim=".">
-                            <citeStructure match=".//milestone[@unit='subsection']" use="@n" unit="subsection" delim="."/>
+                    <citeStructure match=".//dap:self-closing(milestone[@unit='section'])" use="@n" unit="section" delim=".">
+                        <citeStructure match=".//dap:self-closing(milestone[@unit='item'])" use="@n" unit="item" delim=".">
+                            <citeStructure match=".//dap:self-closing(milestone[@unit='subsection'])" use="@n" unit="subsection" delim="."/>
                         </citeStructure>
                     </citeStructure>
                 </citeStructure>
             </refsDecl>
             <refsDecl n="physical">
-                <citeStructure match="/TEI/text/body//pb" use="@n" unit="page">
-                    <citeStructure match=".//lb" use="@n" unit="line" delim="."/>
+                <citeStructure match="/TEI/text/body//dap:self-closing(pb)" use="@n" unit="page">
+                    <citeStructure match=".//dap:self-closing(lb)" use="@n" unit="line" delim="."/>
                 </citeStructure>
             </refsDecl>
         </encodingDesc>
