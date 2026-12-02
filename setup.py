@@ -25,7 +25,7 @@ with open(path.join(here, 'requirements.txt'), encoding='utf-8') as f:
 
 setup(
     name='hooktest',
-    version="2.0.0",
+    version="2.0.0rc0",
     description='Library for testing CiteStructure data, using Dapitains library',
     long_description=long_description,
     url='http://github.com/cllg/hooktest',
