@@ -28,6 +28,7 @@ setup(
     version="2.0.0rc0",
     description='Library for testing CiteStructure data, using Dapitains library',
     long_description=long_description,
+    long_description_content_type='text/markdown',
     url='http://github.com/cllg/hooktest',
     author='Thibault Clérice',
     author_email='leponteineptique@gmail.com',
